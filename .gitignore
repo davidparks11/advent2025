@@ -2,3 +2,5 @@
 *.ez
 /build
 erl_crash.dump
+# Eric has asked that people do not copy inputs to source code, see: https://adventofcode.com/about
+/resources
